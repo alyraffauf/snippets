@@ -40,6 +40,7 @@
                   {uses = "DeterminateSystems/nix-installer-action@main";}
                   {
                     uses = "cachix/cachix-action@master";
+                    continue-on-error = true;
                     "with" = {
                       name = "alyraffauf";
                       authToken = "\${{ secrets.CACHIX_AUTH_TOKEN }}";
